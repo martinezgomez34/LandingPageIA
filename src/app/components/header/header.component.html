@@ -1,0 +1,16 @@
+<header class="header">
+  <nav class="nav">
+    <div class="logo">
+      <span class="logo-icon">🤖</span>
+      <span class="logo-text">AI Solutions</span>
+    </div>
+    
+    <ul class="nav-menu">
+      <li *ngFor="let item of menuItems">
+        <a [href]="item.link" class="nav-link">{{ item.name }}</a>
+      </li>
+    </ul>
+    
+    <button class="cta-button">Comenzar</button>
+  </nav>
+</header>

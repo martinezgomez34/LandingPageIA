@@ -1,0 +1,28 @@
+<section class="about" id="about">
+  <div class="container">
+    <div class="about-content">
+      <div class="about-text">
+        <h2>Transformando el Mundo con IA</h2>
+        <p>
+          Nuestra plataforma de inteligencia artificial está diseñada para ayudar 
+          a empresas de todos los tamaños a aprovechar el poder de la IA. Desde 
+          automatización de procesos hasta análisis predictivo, ofrecemos soluciones 
+          escalables y personalizadas.
+        </p>
+        <ul class="benefits-list">
+          <li>Implementación rápida y sencilla</li>
+          <li>Soporte técnico 24/7</li>
+          <li>Actualizaciones constantes</li>
+          <li>Seguridad de primer nivel</li>
+        </ul>
+      </div>
+      
+      <div class="about-stats">
+        <div class="stat-item" *ngFor="let stat of stats">
+          <div class="stat-number">{{ stat.number }}</div>
+          <div class="stat-label">{{ stat.label }}</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
